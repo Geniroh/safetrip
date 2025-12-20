@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SafeTravel Manifest - Digital Safety for Nigerian Roads</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        h1, h2, h3, h4, h5, h6, .font-heading { font-family: 'Plus Jakarta Sans', sans-serif; }
+        body { font-family: 'Open Sans', sans-serif; }
+        .mobile-sticky-cta {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            z-index: 50;
+            box-shadow: 0 -4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-[#F4F7F9] text-[#172B4D] pb-24 md:pb-0">
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 flex items-center justify-between px-6 py-4 bg-white shadow-sm md:px-12">
+        <div class="text-2xl font-extrabold text-[#0052CC] font-heading">Safe<span class="text-[#FFD700]">Trip</span></div>
+        <div class="hidden space-x-8 md:flex text-[#172B4D] font-medium">
+            <a href="#how-it-works" class="hover:text-[#0052CC] transition">How it Works</a>
+            <a href="#benefits" class="hover:text-[#0052CC] transition">Benefits</a>
+            <a href="#faq" class="hover:text-[#0052CC] transition">FAQ</a>
+        </div>
+        <button class="hidden md:block bg-[#0052CC] text-white px-6 py-2 rounded-full font-bold hover:bg-[#0747A6] transition">Partner with Us</button>
+    </nav>
+
+    <!-- Section 1: Hero -->
+    <header class="relative px-6 py-16 md:px-12 md:py-24 bg-gradient-to-br from-white to-[#EBF2FF] overflow-hidden">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-12">
+            
+            <div class="md:w-1/2 text-center md:text-left z-10">
+                <div class="inline-block px-4 py-1 mb-6 rounded-full bg-[#FFD700] text-[#172B4D] font-bold text-xs uppercase tracking-widest">
+                    🚀 Nigeria's First Digital Manifest Platform
+                </div>
+                <h1 class="text-4xl md:text-6xl font-extrabold text-[#172B4D] leading-tight mb-6">
+                    Travel with <span class="text-[#0052CC]">Peace of Mind.</span> Covered Every Kilometers.
+                </h1>
+                <p class="text-lg text-slate-600 mb-8 leading-relaxed">
+                    The first digital manifest platform in Nigeria that secures your journey. Instant medical cover, emergency contact alerts, and verified passenger safety for every trip.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                    <button class="bg-[#0052CC] text-white px-8 py-4 rounded-xl font-bold shadow-lg shadow-blue-200 hover:scale-105 transition transform active:scale-95 text-lg">
+                        Get Started as a Transport Partner
+                    </button>
+                    <button class="bg-white text-[#172B4D] border-2 border-slate-200 px-8 py-4 rounded-xl font-bold hover:bg-slate-50 transition text-lg">
+                        Check My Trip Insurance Status
+                    </button>
+                </div>
+            </div>
+
+            <div class="md:w-1/2 relative flex justify-center">
+                <!-- 3D Illustration / Phone Mockup Placeholder -->
+                <div class="relative z-10 bg-white p-4 rounded-[2.5rem] shadow-2xl border-8 border-[#172B4D] w-full max-w-[320px] rotate-2">
+                    <div class="bg-[#0052CC] h-14 rounded-t-2xl flex items-center justify-between px-5">
+                        <div class="flex items-center gap-2">
+                             <div class="w-2 h-2 bg-white rounded-full"></div>
+                             <div class="w-2 h-2 bg-white opacity-50 rounded-full"></div>
+                        </div>
+                        <div class="text-white text-xs font-bold tracking-wider">SAFETRIP</div>
+                    </div>
+                    <div class="p-6 space-y-5 bg-white rounded-b-2xl h-[400px]">
+                        <div class="text-center">
+                            <div class="inline-block p-3 rounded-full bg-green-100 text-green-600 mb-2">
+                                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            </div>
+                            <h3 class="font-bold text-[#172B4D] text-lg">Trip Secured</h3>
+                        </div>
+                        
+                        <div class="border-2 border-dashed border-[#FFD700] bg-yellow-50 rounded-xl p-4 flex flex-col items-center justify-center gap-2">
+                            <div class="w-32 h-32 bg-white p-2 rounded-lg shadow-sm">
+                                <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=Safetrip-Demo" alt="Manifest QR" class="w-full h-full object-contain">
+                            </div>
+                            <span class="text-[10px] font-bold text-yellow-700 tracking-widest uppercase">Scan for Medical Cover</span>
+                        </div>
+
+                        <div class="bg-blue-50 p-4 rounded-xl border border-blue-100">
+                             <div class="flex justify-between items-center mb-1">
+                                <span class="text-xs text-blue-500 font-bold uppercase">Emergency Contact</span>
+                                <span class="text-xs text-green-600 font-bold">✔ Verified</span>
+                             </div>
+                             <div class="font-bold text-[#172B4D]">Mrs. Adebayo (Wife)</div>
+                             <div class="text-xs text-slate-500">+234 800 123 4567</div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Background decorative blob -->
+                <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-[#FFD700]/20 blur-3xl rounded-full -z-0"></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Section 2: Pain Points -->
+    <section class="py-16 px-6 md:px-12 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Why Digital Manifests?</h2>
+                <p class="text-slate-600 max-w-2xl mx-auto">Paper records are unreliable. We replace them with a system that works when it matters most.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="p-8 rounded-2xl bg-slate-50 border border-slate-100 hover:shadow-xl transition group">
+                    <div class="w-14 h-14 bg-red-100 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition">
+                        <svg class="w-7 h-7 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Lost Documents</h3>
+                    <p class="text-slate-600">Paper manifests get destroyed in accidents or lost in transit. Digital records are cloud-secured and forever accessible.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="p-8 rounded-2xl bg-slate-50 border border-slate-100 hover:shadow-xl transition group">
+                    <div class="w-14 h-14 bg-orange-100 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition">
+                       <svg class="w-7 h-7 text-orange-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">No Emergency Contact</h3>
+                    <p class="text-slate-600">First responders often can't reach families. We notify your Next of Kin instantly via SMS with your location.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="p-8 rounded-2xl bg-slate-50 border border-slate-100 hover:shadow-xl transition group">
+                    <div class="w-14 h-14 bg-blue-100 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition">
+                        <svg class="w-7 h-7 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.384-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Medical Delays</h3>
+                    <p class="text-slate-600">Hospitals often demand deposits before treatment. We provide a Guarantee of Payment (GOP) via our HMO partners instantly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: How It Works -->
+    <section id="how-it-works" class="py-16 px-6 md:px-12 bg-[#172B4D] text-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="md:flex md:items-center md:justify-between gap-12">
+                <div class="md:w-1/3 mb-12 md:mb-0">
+                    <h2 class="text-3xl font-bold mb-6">Simple 3-Step Protection</h2>
+                    <p class="text-blue-200 text-lg">Our system integrates seamlessly into existing booking processes for motor parks and transport apps.</p>
+                </div>
+                <div class="md:w-2/3 grid sm:grid-cols-3 gap-6">
+                    <div class="relative pl-8 border-l-2 border-blue-500/30">
+                        <span class="absolute -left-2.5 top-0 w-5 h-5 bg-[#FFD700] rounded-full border-4 border-[#172B4D]"></span>
+                        <h4 class="text-xl font-bold text-[#FFD700] mb-2">1. Register</h4>
+                        <p class="text-sm text-slate-300">Transport companies or passengers enter trip details at the point of booking.</p>
+                    </div>
+                    <div class="relative pl-8 border-l-2 border-blue-500/30">
+                        <span class="absolute -left-2.5 top-0 w-5 h-5 bg-[#0052CC] rounded-full border-4 border-[#172B4D]"></span>
+                        <h4 class="text-xl font-bold text-[#0052CC] mb-2">2. Activate</h4>
+                        <p class="text-sm text-slate-300">The manifest is locked and insurance is triggered automatically as the bus moves.</p>
+                    </div>
+                    <div class="relative pl-8 border-l-2 border-blue-500/30">
+                        <span class="absolute -left-2.5 top-0 w-5 h-5 bg-green-500 rounded-full border-4 border-[#172B4D]"></span>
+                        <h4 class="text-xl font-bold text-green-500 mb-2">3. Protect</h4>
+                        <p class="text-sm text-slate-300">In an emergency, your digital profile is the key to instant medical and family support.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Benefits -->
+    <section id="benefits" class="py-20 px-6 md:px-12 bg-[#F4F7F9]">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-[#172B4D]">Value for Everyone</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-0 rounded-2xl overflow-hidden shadow-xl bg-white divide-y md:divide-y-0 md:divide-x divide-slate-100">
+                <!-- Transport Companies -->
+                <div class="p-10 hover:bg-slate-50 transition">
+                    <div class="text-[#0052CC] font-bold tracking-wider text-xs uppercase mb-4">For Transport Companies</div>
+                    <h3 class="text-2xl font-bold mb-4">Legal Compliance & Trust</h3>
+                    <p class="text-slate-600 mb-6">Legal compliance made easy. Reduce liability, automate manifest submission, and build massive passenger trust.</p>
+                    <ul class="space-y-3 text-sm text-slate-500">
+                        <li class="flex items-center gap-2"><svg class="w-4 h-4 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Zero Paperwork</li>
+                        <li class="flex items-center gap-2"><svg class="w-4 h-4 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Digital Archiving</li>
+                    </ul>
+                </div>
+
+                <!-- Passengers -->
+                <div class="p-10 bg-[#EBF2FF] relative overflow-hidden">
+                    <div class="absolute top-0 right-0 p-2">
+                        <span class="bg-[#FFD700] text-[#172B4D] text-[10px] font-bold px-2 py-1 rounded">POPULAR</span>
+                    </div>
+                    <div class="text-[#0052CC] font-bold tracking-wider text-xs uppercase mb-4">For Passengers</div>
+                    <h3 class="text-2xl font-bold mb-4">₦500k+ Medical Cover</h3>
+                    <p class="text-slate-700 mb-6">Get substantial emergency medical cover and 24/7 family notification systems. Travel without fear.</p>
+                    <ul class="space-y-3 text-sm text-slate-600">
+                        <li class="flex items-center gap-2"><svg class="w-4 h-4 text-[#0052CC]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Instant SMS Alerts</li>
+                        <li class="flex items-center gap-2"><svg class="w-4 h-4 text-[#0052CC]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> No Hospital Deposits</li>
+                    </ul>
+                </div>
+
+                <!-- Regulators -->
+                <div class="p-10 hover:bg-slate-50 transition">
+                    <div class="text-[#0052CC] font-bold tracking-wider text-xs uppercase mb-4">For Regulators (FRSC)</div>
+                    <h3 class="text-2xl font-bold mb-4">Real-time Verification</h3>
+                    <p class="text-slate-600 mb-6">Instant vehicle verification and real-time roadside data access for improved road safety enforcement.</p>
+                    <ul class="space-y-3 text-sm text-slate-500">
+                        <li class="flex items-center gap-2"><svg class="w-4 h-4 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Digital Audit Trail</li>
+                        <li class="flex items-center gap-2"><svg class="w-4 h-4 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Accident Analytics</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Trust Signals -->
+    <section class="py-12 border-y border-slate-200 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-wrap justify-center items-center gap-8 md:gap-16 grayscale opacity-70">
+                <!-- Placeholders for Logos -->
+                <div class="h-10 flex items-center font-bold text-xl text-slate-400">AXA Mansard</div>
+                <div class="h-10 flex items-center font-bold text-xl text-slate-400">Leadway</div>
+                <div class="h-10 flex items-center font-bold text-xl text-slate-400">AIICO</div>
+                <div class="h-10 flex items-center font-bold text-xl text-slate-400">Hygeia HMO</div>
+            </div>
+            
+            <div class="mt-12 text-center">
+                 <div class="inline-flex items-center gap-6 bg-slate-50 px-6 py-3 rounded-full border border-slate-100">
+                    <span class="text-sm font-semibold text-slate-600 flex items-center gap-2">
+                        <svg class="w-4 h-4 text-green-500" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                        NDPA Compliant
+                    </span>
+                    <span class="text-sm font-semibold text-slate-600 flex items-center gap-2">
+                        <svg class="w-4 h-4 text-green-500" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                        256-bit SSL Encrypted
+                    </span>
+                 </div>
+            </div>
+
+            <div class="mt-12 max-w-3xl mx-auto text-center">
+                <blockquote class="text-xl md:text-2xl font-serif italic text-slate-600">
+                    "This system is what the Nigerian road sector has been waiting for to save lives. It transforms how we handle road safety data."
+                </blockquote>
+                <div class="mt-4 font-bold text-[#172B4D]">— Dr. Emeka Okonkwo, Transport Safety Expert</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: FAQ -->
+    <section id="faq" class="py-16 px-6 md:px-12 bg-[#F4F7F9]">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-10">Frequently Asked Questions</h2>
+            <div class="space-y-4">
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100">
+                    <h3 class="font-bold text-lg mb-2 text-[#172B4D]">Do I need a smartphone to be on a manifest?</h3>
+                    <p class="text-slate-600">No, you don't. Agents at the park can register you using their devices, and you will still receive your trip protection SMS details.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100">
+                    <h3 class="font-bold text-lg mb-2 text-[#172B4D]">What happens to my data after the trip?</h3>
+                    <p class="text-slate-600">Your data is archived securely in compliance with NDPA laws. It is only accessible for safety verification and emergency purposes.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100">
+                    <h3 class="font-bold text-lg mb-2 text-[#172B4D]">How do hospitals know I am covered?</h3>
+                    <p class="text-slate-600">They simply scan your unique trip QR code or verify your Manifest ID through our dedicated provider portal to confirm coverage instantly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#172B4D] text-slate-300 py-12 px-6">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-8 mb-8 border-b border-slate-700 pb-8">
+            <div class="col-span-1 md:col-span-2">
+                <div class="text-2xl font-extrabold text-white mb-4">Safe<span class="text-[#FFD700]">Trip</span></div>
+                <p class="max-w-sm mb-6">Securing every journey across Nigeria with technology, trust, and transparency.</p>
+                <div class="flex gap-4">
+                    <a href="#" class="hover:text-white">Twitter</a>
+                    <a href="#" class="hover:text-white">LinkedIn</a>
+                    <a href="#" class="hover:text-white">Instagram</a>
+                </div>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4">Platform</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="#" class="hover:text-white">For Passengers</a></li>
+                    <li><a href="#" class="hover:text-white">For Transporters</a></li>
+                    <li><a href="#" class="hover:text-white">Verify Trip</a></li>
+                    <li><a href="#" class="hover:text-white">HMO Partners</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4">Company</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="#" class="hover:text-white">About Us</a></li>
+                    <li><a href="#" class="hover:text-white">Contact</a></li>
+                    <li><a href="#" class="hover:text-white">Privacy Policy</a></li>
+                    <li><a href="#" class="hover:text-white">Terms of Service</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="text-center text-xs text-slate-500">
+            &copy; 2024 Safetrip Nigeria Limited. All rights reserved.
+        </div>
+    </footer>
+
+    <!-- Mobile Sticky CTA -->
+    <div class="mobile-sticky-cta md:hidden bg-white p-4 border-t border-slate-200 flex items-center justify-between gap-4">
+         <div class="text-xs">
+             <div class="font-bold text-[#172B4D]">Traveling soon?</div>
+             <div class="text-slate-500">Secure your trip now.</div>
+         </div>
+         <button class="bg-[#0052CC] text-white px-6 py-3 rounded-lg font-bold text-sm shadow-md">
+             Register Trip
+         </button>
+    </div>
+
+</body>
+</html>
